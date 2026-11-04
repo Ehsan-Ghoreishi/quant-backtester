@@ -7,6 +7,7 @@ env/
 
 # Outputs
 .cache/
+.coverage
 *.png
 !docs/*.png
 *.csv
